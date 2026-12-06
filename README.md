@@ -73,6 +73,13 @@ Property marketplace with buyer, seller and admin roles, real-time chat, wishlis
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raushan23raj/Raushan23raj/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Raushan23raj/Raushan23raj/output/github-contribution-grid-snake.svg" width="90%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Raushan23raj&theme=tokyonight&hide_border=true" alt="Streak" />
 </p>
 
