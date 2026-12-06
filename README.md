@@ -65,14 +65,8 @@ Property marketplace with buyer, seller and admin roles, real-time chat, wishlis
 ## 📊 Stats
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Raushan23raj?style=for-the-badge&logo=github&color=1d4ed8" alt="Followers" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raushan23raj/Raushan23raj/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Raushan23raj/Raushan23raj/output/github-contribution-grid-snake.svg" width="90%" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=Raushan23raj&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raushan23raj&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
 </p>
 
 <p align="center">
