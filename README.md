@@ -1,73 +1,68 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" alt="Raushan Raj, full-stack and AI developer, CSE at BIT Mesra" width="100%" />
-  </picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=200&section=header&text=Raushan%20Raj&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20and%20AI%20developer%20%C2%B7%20CSE%20at%20BIT%20Mesra&descAlignY=60&descSize=20" width="100%" alt="Header" />
+
+<p align="center"><b>Full-stack Developer · AI Builder · Problem Solver</b></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/raushan-raj-02427b29b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/Raushan_06/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://codeforces.com/profile/raushanlakh"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://github.com/Raushan23raj"><img src="https://img.shields.io/badge/GitHub-Raushan23raj-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raushan-raj-02427b29b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Raushan23raj"><img src="https://img.shields.io/badge/GitHub-Raushan23raj-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/Raushan_06/"><img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/raushanlakh"><img src="https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <img src="https://img.shields.io/badge/BIT_Mesra-0f172a?style=flat-square" alt="BIT Mesra"/>
+  <img src="https://img.shields.io/badge/B.Tech_CSE-1d4ed8?style=flat-square" alt="B.Tech CSE"/>
+  <img src="https://img.shields.io/badge/LeetCode_Knight-f59e0b?style=flat-square" alt="LeetCode Knight"/>
+  <img src="https://img.shields.io/badge/Codeforces_Pupil-06b6d4?style=flat-square" alt="Codeforces Pupil"/>
 </p>
 
-## About
+---
 
-I'm a B.Tech Computer Science and Engineering student at BIT Mesra, Ranchi (2023–2027). I build full-stack apps with React, Node.js and MongoDB, and AI tools with Python and LLMs. I'm a Knight on LeetCode and a Pupil on Codeforces.
+## 🧭 About me
 
-Recently I built an app that lets you chat with any CSV file and see the code behind every answer, and added real-time chat, role-based dashboards and image uploads to a property marketplace.
+- 🎓 B.Tech in **Computer Science & Engineering** at **BIT Mesra, Ranchi** (2023–2027)
+- 🏆 **Knight** on LeetCode and **Pupil** on Codeforces
+- 🛠️ I build **full-stack apps** with React, Node.js and MongoDB, and **AI tools** with Python and LLMs
+- 📊 Recently built an app that lets you **chat with any CSV file** and see the code behind every answer
+- 💬 Added **real-time chat, role-based dashboards and image uploads** to a property marketplace
 
-## Projects
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Raushan23raj/Ai-Data-Analyst">AI Data Analyst</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/Raushan23raj/Ai-Data-Analyst?style=flat-square" alt="stars" />
-        <img src="https://img.shields.io/github/languages/top/Raushan23raj/Ai-Data-Analyst?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/Raushan23raj/Ai-Data-Analyst?style=flat-square" alt="last commit" />
-      </p>
-      <p>Upload a CSV, ask questions in plain English, get answers with the Pandas code that produced them. Built with Flask, Pandas and OpenRouter.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Raushan23raj/RealEstate-Platform">RealEstate Platform</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/stars/Raushan23raj/RealEstate-Platform?style=flat-square" alt="stars" />
-        <img src="https://img.shields.io/github/languages/top/Raushan23raj/RealEstate-Platform?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/Raushan23raj/RealEstate-Platform?style=flat-square" alt="last commit" />
-      </p>
-      <p>Property marketplace with buyer, seller and admin roles, real-time chat, wishlists and inquiries. Built with React, Node.js, Express, MongoDB, Socket.IO and Tailwind.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Raushan23raj/Ai-Research-Agent">AI Research Agent</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/Raushan23raj/Ai-Research-Agent?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/Raushan23raj/Ai-Research-Agent?style=flat-square" alt="last commit" />
-      </p>
-      <p>A research agent built with Python, RAG and LLMs.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Raushan23raj/Ai_ChatBot">AI ChatBot</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/Raushan23raj/Ai_ChatBot?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/Raushan23raj/Ai_ChatBot?style=flat-square" alt="last commit" />
-      </p>
-      <p>An AI chatbot project.</p>
-    </td>
-  </tr>
-</table>
+## 💼 My work
 
-## Toolbox
+### Personal projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,flask,js,react,nodejs,express,mongodb,tailwind,vite,html,css,git,github,docker&perline=14" alt="Python, Flask, JavaScript, React, Node.js, Express, MongoDB, Tailwind, Vite, HTML, CSS, Git, GitHub, Docker" />
+**📊 [AI Data Analyst](https://github.com/Raushan23raj/Ai-Data-Analyst)**
+Upload a CSV, ask questions in plain English, get answers with the Pandas code that produced them.
+![Stars](https://img.shields.io/github/stars/Raushan23raj/Ai-Data-Analyst?style=flat-square&color=1d4ed8)
+![Language](https://img.shields.io/github/languages/top/Raushan23raj/Ai-Data-Analyst?style=flat-square&color=06b6d4)
+![Last commit](https://img.shields.io/github/last-commit/Raushan23raj/Ai-Data-Analyst?style=flat-square&color=0f172a)
+<br/>`Flask` `Pandas` `OpenRouter`
+
+**🏡 [RealEstate Platform](https://github.com/Raushan23raj/RealEstate-Platform)**
+Property marketplace with buyer, seller and admin roles, real-time chat, wishlists and inquiries.
+![Stars](https://img.shields.io/github/stars/Raushan23raj/RealEstate-Platform?style=flat-square&color=1d4ed8)
+![Language](https://img.shields.io/github/languages/top/Raushan23raj/RealEstate-Platform?style=flat-square&color=06b6d4)
+![Last commit](https://img.shields.io/github/last-commit/Raushan23raj/RealEstate-Platform?style=flat-square&color=0f172a)
+<br/>`React` `Node.js` `Express` `MongoDB` `Socket.IO` `Tailwind`
+
+**🔎 [AI Research Agent](https://github.com/Raushan23raj/Ai-Research-Agent)**
+![Last commit](https://img.shields.io/github/last-commit/Raushan23raj/Ai-Research-Agent?style=flat-square&color=0f172a)
+
+**🤖 [AI ChatBot](https://github.com/Raushan23raj/Ai_ChatBot)**
+![Last commit](https://img.shields.io/github/last-commit/Raushan23raj/Ai_ChatBot?style=flat-square&color=0f172a)
+
+---
+
+## 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,js,react,nodejs,express,mongodb,tailwind,vite,html,css,git,github,docker&perline=7" alt="Skills" />
 </p>
 
-## Stats
+---
+
+## 📊 Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Raushan23raj&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
@@ -82,3 +77,7 @@ Recently I built an app that lets you chat with any CSV file and see the code be
   <img src="https://leetcard.jacoblin.cool/Raushan_06?theme=dark&font=Fira%20Code&border=0" height="180" alt="LeetCode stats" />
   <img src="https://codeforces-readme-stats.vercel.app/api/card?username=raushanlakh&theme=tokyonight" height="180" alt="Codeforces stats" />
 </p>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
